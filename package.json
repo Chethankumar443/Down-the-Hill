@@ -1,7 +1,7 @@
 {
   "name": "down-the-wall",
-  "version": "1.0.1",
-  "description": "Ride a mountain bike down 1.8 km of the Great Wall at sunrise. Browser WebGL2 game with zero runtime dependencies.",
+  "version": "1.0.2",
+  "description": "Down the Wall — 3D WebGL2 mountain bike downhill game down 1.8 km of the Great Wall at sunrise. Zero dependencies, Three.js + Jolt Physics, playable in browser via npx or play CLI.",
   "type": "module",
   "main": "start.mjs",
   "exports": {
@@ -33,10 +33,26 @@
     "README.md"
   ],
   "keywords": [
-    "game",
-    "webgl",
+    "down-the-wall",
+    "downhill-mtb",
+    "mountain-bike-game",
+    "biking-game",
+    "great-wall",
+    "3d-browser-game",
+    "webgl2",
+    "webgl-game",
     "threejs",
-    "mountain-bike",
-    "browser-game"
+    "jolt-physics",
+    "wasm-game",
+    "html5-game",
+    "indie-game",
+    "racing-game",
+    "tricks",
+    "ghost-race",
+    "daily-challenge",
+    "pwa-game",
+    "cli-game",
+    "zero-dependency",
+    "npx-game"
   ]
 }
