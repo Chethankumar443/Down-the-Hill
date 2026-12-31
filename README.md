@@ -6,24 +6,34 @@ Play the original: https://anstap-ride.pages.dev
 
 ## Start it
 
-### Play via npm (easiest)
+### Play via npm
+
+Run it straight from npm with Node.js 18+:
 
 ```
 npx down-the-wall
 ```
 
-Or install globally and launch with `play` (or `down-the-wall`):
+Or install it globally and launch with `play` (or `down-the-wall`):
 
 ```
 npm install -g down-the-wall
 play
 ```
 
-This starts the local server and opens the game in your default browser automatically. Options: `--port <n>`, `--map switchback`, `--daily`, `--no-open`.
+This starts a local HTTP server (port `5220`, or the next free port if busy) and opens the game in your default browser automatically.
+
+| Flag | What it does |
+|---|---|
+| `-p, --port <n>` | Use a specific port (default `5220`) |
+| `-m, --map <name>` | Launch directly on `classic` or `switchback` |
+| `--daily` | Launch today's Daily Challenge |
+| `--no-open` | Start the server without opening a browser tab |
+| `-h, --help` | Print CLI help |
 
 ### From source
 
-You need Node.js (any version from 18) or Python 3. Open a terminal in this folder and type one line:
+You need Node.js (18+) or Python 3. Open a terminal in this folder and run:
 
 ```
 node start.mjs
@@ -35,9 +45,16 @@ or, if you have Python and no Node:
 python start.py
 ```
 
-Then open http://localhost:5220 in Chrome or Edge on a computer. Other browsers were not tested with this package. A double click on `index.html` does not work: a page with modules and workers needs a server, and this is a very small one.
+Then open http://localhost:5220 in Chrome or Edge. A double click on `index.html` will not work because ES modules and Web Workers require an HTTP server. After any edit in `site/`, reload the page.
 
-After a change in the code just reload the page.
+## What is in the game
+
+- **Customize (`Kit`, `Bike`, `World`, `Map`):** Live 3D preview beside the menu. Pick jersey kits (including medal-unlockable **Imperial** and **Jade**), bike frame paints, world atmospheres (**Sunrise**, **Snow**, **Mist**, **Dusk**), and routes (**The Classic Ride** or **Switchback**).
+- **Ghost race & tower splits:** Your best clean run per map is recorded at 20 Hz with its look snapshot and replayed as a translucent ghost, with live `±` split times at each watchtower.
+- **Tricks & combos:** Whip, No-hands, and Superman tricks score points from air time, clean landings, and 2-second combo chains.
+- **Daily challenge (`?daily=1`):** Date-seeded obstacle shuffle and modifiers (mist, sun shift, no-brakes, one-life) with streak tracking.
+- **Photo mode, clips & share cards:** Pause to enter free-camera Photo mode (`Space` snaps a PNG) or record a `.webm` clip on High/Medium graphics; on the finish screen, export a `1200×630` PNG Share Card.
+- **Mobile & offline PWA:** Touch devices get virtual steer/pedal/brake/jump controls and automatic GPU tuning (`?phone=1` previews touch controls on desktop). Installable offline via the web manifest and service worker.
 
 ## Keys
 
