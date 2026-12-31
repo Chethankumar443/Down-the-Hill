@@ -21,6 +21,12 @@ npm install -g down-the-wall
 play
 ```
 
+To update an existing global install to the latest version:
+
+```
+npm install -g down-the-wall@latest
+```
+
 This starts a local HTTP server (port `5220`, or the next free port if busy) and opens the game in your default browser automatically.
 
 | Flag | What it does |
