@@ -1,0 +1,30 @@
+{
+  "name": "down-the-wall",
+  "version": "1.0.0",
+  "description": "Ride a mountain bike down ~1.8 km of the Great Wall of China at sunrise. Runs in your browser.",
+  "type": "module",
+  "author": "Chethan Kumar Jagadish Ulavi",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "bin": {
+    "down-the-wall": "bin/cli.mjs",
+    "play": "bin/cli.mjs"
+  },
+  "files": [
+    "bin/",
+    "site/",
+    "licenses/",
+    "start.mjs",
+    "LICENSE",
+    "README.md"
+  ],
+  "keywords": [
+    "game",
+    "webgl",
+    "threejs",
+    "mountain-bike",
+    "browser-game"
+  ]
+}
